@@ -8,6 +8,10 @@ Create Twitter secret:
 ```
 kubectl create secret generic tfemily-twitter-secret -n tfemily --from-literal='TWITTER_CONSUMER_KEY=changeme' --from-literal='TWITTER_CONSUMER_SECRET=changeme'
 ```
+Create Discord secret:
+```
+kubectl create secret generic tfemily-discord-secret -n tfemily --from-literal='DISCORD_TOKEN=changeme''
+```
 
 Follow directions here to create and setup the ingress controller and cert manager:
 https://www.digitalocean.com/community/tutorials/how-to-set-up-an-nginx-ingress-with-cert-manager-on-digitalocean-kubernetes
