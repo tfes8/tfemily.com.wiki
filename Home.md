@@ -10,7 +10,7 @@ kubectl create secret generic tfemily-twitter-secret -n tfemily --from-literal='
 ```
 Create Discord secret:
 ```
-kubectl create secret generic tfemily-discord-secret -n tfemily --from-literal='DISCORD_TOKEN=changeme''
+kubectl create secret generic tfemily-discord-secret -n tfemily --from-literal='DISCORD_TOKEN=changeme'
 ```
 
 Follow directions here to create and setup the ingress controller and cert manager:
