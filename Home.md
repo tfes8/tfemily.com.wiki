@@ -17,6 +17,10 @@ Create Discord secret:
 ```
 kubectl create secret generic tfemily-discord-secret -n tfemily --from-literal='DISCORD_TOKEN=changeme'
 ```
+Create Email SMTP secret:
+```
+kubectl create secret generic tfemily-email-smtp-secret -n tfemily --from-literal='SMTP_HOST=changeme' --from-literal='SMTP_USERNAME=changeme' --from-literal='SMTP_PASSWORD=changeme'
+```
 
 Follow directions here to create and setup the ingress controller and cert manager:
 https://www.digitalocean.com/community/tutorials/how-to-set-up-an-nginx-ingress-with-cert-manager-on-digitalocean-kubernetes
