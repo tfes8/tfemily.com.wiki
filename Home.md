@@ -17,6 +17,10 @@ Create Discord secret:
 ```
 kubectl create secret generic tfemily-discord-secret -n tfemily --from-literal='DISCORD_TOKEN=changeme'
 ```
+Create TheMovieDatabase secret:
+```
+kubectl create secret generic tfemily-themoviedb-secret -n tfemily --from-literal='TMDB_API_KEY=changeme'
+```
 Create Email SMTP secret:
 ```
 kubectl create secret generic tfemily-email-smtp-secret -n tfemily --from-literal='SMTP_HOST=changeme' --from-literal='SMTP_USERNAME=changeme' --from-literal='SMTP_PASSWORD=changeme'
